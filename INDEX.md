@@ -8,9 +8,10 @@ Complete index of all planning documents created for the LangChain Document Mana
 |--------------|-------|--------|
 | Vision | 1 | ✅ Complete |
 | Features | 4 / 23 | 🟡 17% |
-| Epics | 3 / ~50 | 🟡 5% |
+| Epics | 10 / ~50 | 🟢 20% |
 | User Stories | 3 / ~200 | 🟡 1% |
 | System Prompts | 9 | ✅ Complete |
+| Enhancements | 1 | ✅ Complete |
 
 ## 📋 Summary Documents
 
@@ -20,6 +21,9 @@ Complete index of all planning documents created for the LangChain Document Mana
 | [PLANNING_SUMMARY.md](./PLANNING_SUMMARY.md) | Complete planning summary with statistics | ✅ |
 | [features-summary.md](./features-summary.md) | Index of all 23 features | ✅ |
 | [INDEX.md](./INDEX.md) | This file - document navigation | ✅ |
+| [enhancement-domain-and-ux-model.md](./enhancement-domain-and-ux-model.md) | Future enhancement: Single project domain model | ✅ |
+| [meta.md](./meta.md) | Meta documentation about documentation generation | ✅ |
+| [git-setup.md](./git-setup.md) | Git configuration and workflow | ✅ |
 
 ## 🎯 Vision Document
 
@@ -57,7 +61,7 @@ Complete index of all planning documents created for the LangChain Document Mana
 
 Features F4, F5, F7-F23 to be created. See [features-summary.md](./features-summary.md) for complete list.
 
-## 📦 Epic Documents (3 of ~50)
+## 📦 Epic Documents (10 of ~50)
 
 ### Feature F1: Database & Vector Store Setup
 
@@ -66,8 +70,29 @@ Features F4, F5, F7-F23 to be created. See [features-summary.md](./features-summ
 | F1-E1 | [epic-f1-e1-docker-postgresql-setup.md](./epic-f1-e1-docker-postgresql-setup.md) | Docker & PostgreSQL Setup | 5 | 5 | ✅ |
 | F1-E2 | [epic-f1-e2-database-schema-design.md](./epic-f1-e2-database-schema-design.md) | Database Schema Design | 8 | 10 | ✅ |
 | F1-E3 | [epic-f1-e3-database-migrations.md](./epic-f1-e3-database-migrations.md) | Database Migrations with Alembic | 5 | 6 | ✅ |
+| F1-E4 | [epic-f1-e4-sqlalchemy-orm-models.md](./epic-f1-e4-sqlalchemy-orm-models.md) | SQLAlchemy ORM Models | 8 | 4 | ✅ |
+| F1-E5 | [epic-f1-e5-document-relationships.md](./epic-f1-e5-document-relationships.md) | Document Relationships & Hierarchy | 5 | 4 | ✅ |
+| F1-E6 | [epic-f1-e6-vector-embeddings.md](./epic-f1-e6-vector-embeddings.md) | Vector Embeddings & Similarity Search | 8 | 5 | ✅ |
+| F1-E7 | [epic-f1-e7-rest-api-layer.md](./epic-f1-e7-rest-api-layer.md) | REST API Layer & E2E Testing | 13 | 5 | ✅ |
 
-**Feature F1 Total:** 18 story points, ~21 user stories estimated
+**Feature F1 Total:** 52 story points, ~39 user stories estimated
+
+### Feature F2: Document Type Configuration System
+
+| ID | File | Name | Story Points | Stories | Status |
+|----|------|------|-------------|---------|--------|
+| F2-E1 | [epic-f2-e1-configuration-service-api.md](./epic-f2-e1-configuration-service-api.md) | Configuration Service & API | 8 | TBD | ✅ |
+| F2-E2 | [epic-f2-e2-admin-ui.md](./epic-f2-e2-admin-ui.md) | Admin UI for Configuration | 13 | TBD | ✅ |
+
+**Feature F2 Total:** 21 story points, TBD user stories
+
+### Feature F3: LangChain Integration & Prompt Management
+
+| ID | File | Name | Story Points | Stories | Status |
+|----|------|------|-------------|---------|--------|
+| F3-E1 | [epic-f3-e1-openai-conversation-chain.md](./epic-f3-e1-openai-conversation-chain.md) | OpenAI Conversation Chain Integration | 13 | TBD | ✅ |
+
+**Feature F3 Total:** 13 story points, TBD user stories
 
 ## 📝 User Story Documents (3 of ~200)
 
@@ -171,10 +196,12 @@ DDD Designer:
 
 - [x] Vision document with 23 features
 - [x] 4 detailed feature documents (F1, F2, F3, F6)
-- [x] 3 epic documents for Feature F1
+- [x] 10 epic documents (7 for F1, 2 for F2, 1 for F3)
 - [x] 3 user stories for Epic F1-E1
 - [x] System prompts for all 9 document types
 - [x] Complete planning documentation
+- [x] Enhancement proposal for single project domain model
+- [x] Meta documentation and git setup guides
 
 ### 🟡 In Progress
 
@@ -208,7 +235,7 @@ DDD Designer:
 |-------|------------------|---------|------------|
 | Vision | 1 | 1 | 100% ✅ |
 | Features | 23 | 4 | 17% 🟡 |
-| Epics | ~50-60 | 3 | ~5% 🟡 |
+| Epics | ~50-60 | 10 | ~18% 🟢 |
 | User Stories | ~200-300 | 3 | ~1% 🟡 |
 
 ## 🔍 Document Search by Topic
@@ -317,7 +344,8 @@ All documents follow consistent structure:
 
 ---
 
-**Document Count:** 14 files created
-**Total Lines:** ~6,000+ lines of planning documentation
+**Document Count:** 18 files created (4 features, 10 epics, 3 user stories, 1 enhancement)
+**Total Lines:** ~8,000+ lines of planning documentation
 **Status:** ✅ Planning Phase Complete
 **Ready for:** Implementation
+**Last Updated:** 2025-10-01
